@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cities>
+  <city key="1">
+    <id>1001</id>
+    <name>Moscow</name>
+    <area>2511</area>
+    <population>12500000</population>
+    <timezone>3.0</timezone>
+    <standardOfLiving>MEDIUM</standardOfLiving>
+  </city>
+  <city key="2">
+    <id>1002</id>
+    <name>Saint-Petersburg</name>
+    <area>1439</area>
+    <population>5398000</population>
+    <timezone>3.0</timezone>
+    <standardOfLiving>ULTRA_HIGH</standardOfLiving>
+  </city>
+  <city key="99">
+    <id>1246974451</id>
+    <name>ScriptCity</name>
+    <area>500</area>
+    <population>1000000</population>
+    <timezone>3.0</timezone>
+    <standardOfLiving>MEDIUM</standardOfLiving>
+  </city>
+</cities>
